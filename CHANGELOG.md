@@ -1,6 +1,20 @@
 # Changelog
 
 Wardens of the Six Realms, newest first. The same list is in the game under *What's new*.
+## v0.6.3 (2026-12-15)
+
+- Enemies no longer stop when they reach your units: they keep pushing forward at a slower pace while they fight.
+- Instead of being stopped, every hit slows an enemy down a little for a moment.
+- Only critical hits jolt enemies back.
+
+<details><summary>Magyarul</summary>
+
+- Az ellenfelek már nem állnak meg az egységeidnél: harc közben lassabban, de továbbnyomulnak.
+- Megállás helyett minden találat egy pillanatra kicsit lelassítja az ellenfelet.
+- Csak a kritikus találat löki meg az ellenfelet.
+
+</details>
+
 ## v0.6.2 (2026-12-15)
 
 - "What's new" in the main menu: the changelog by version, in English and Hungarian.
