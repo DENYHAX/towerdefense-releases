@@ -1,6 +1,24 @@
 # Changelog
 
 Wardens of the Six Realms, newest first. The same list is in the game under *What's new*.
+## v0.9.0 (2026-12-16)
+
+- Four new playable factions: Undead, Humans, Plants and Demons, each with 7 units (including a gold earner), their own specialisations and art.
+- 13 new cross-faction synergies, such as Shield Wall, Sacred Grove, Hellfire Pact and Holy War.
+- Sound and music: every shot, spell, hit, death, summon, coin, wave horn, victory and defeat has a sound, plus a battle theme and a menu theme. Separate volume sliders in Settings for master, music, sound effects and interface.
+- Units and enemies now walk with stepping legs and swing their whole upper body when they strike, shoot or throw.
+- A wave progress bar in the top bar shows how many enemies of the current wave are still left.
+
+<details><summary>Magyarul</summary>
+
+- Négy új játszható frakció: élőholtak, emberek, növények és démonok, mindegyik 7 egységgel (köztük egy aranytermelővel), saját specializációkkal és grafikával.
+- 13 új frakciók közötti szinergia, például Pajzsfal, Szent liget, Pokoltűz-paktum és Szent háború.
+- Hangok és zene: minden lövésnek, varázslatnak, találatnak, halálnak, megidézésnek, érmének, hullámkürtnek, győzelemnek és vereségnek van hangja, emellett csatazene és menüzene. Külön hangerő-csúszkák a beállításokban: fő, zene, hangeffektek és felület.
+- Az egységek és ellenfelek lépő lábakkal sétálnak, és ütésnél, lövésnél, dobásnál az egész felsőtestükkel lendítenek.
+- Hullámjelző sáv a felső sorban: mutatja, hány ellenfél van még hátra az aktuális hullámból.
+
+</details>
+
 ## v0.8.0 (2026-12-16)
 
 - New art direction: the battlefield is now drawn at twice the pixel density, so every unit, enemy, tree and building has far more detail at the same size.
