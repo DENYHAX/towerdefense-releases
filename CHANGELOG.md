@@ -1,6 +1,22 @@
 # Changelog
 
 Wardens of the Six Realms, newest first. The same list is in the game under *What's new*.
+## v0.8.0 (2026-12-16)
+
+- New art direction: the battlefield is now drawn at twice the pixel density, so every unit, enemy, tree and building has far more detail at the same size.
+- All 14 units, 34 enemies, the castle, houses, trees and every chapter's props were redrawn in the new detailed style.
+- Detailed grass, snow, ash and road textures with blended road edges, plus small ground details: grass tufts, flowers, mushrooms, ferns, frost and embers.
+- New special position buildings and a new windmill.
+
+<details><summary>Magyarul</summary>
+
+- Új grafikai irány: a csatatér mostantól dupla pixelsűrűséggel rajzol, így minden egység, ellenfél, fa és épület sokkal részletesebb ugyanakkora méretben.
+- Mind a 14 egység, 34 ellenfél, a vár, a házak, a fák és minden fejezet tereptárgyai új, részletes stílusban.
+- Kidolgozott fű-, hó-, hamu- és úttextúrák, valamint apró díszek a talajon: fűcsomók, virágok, gombák, páfrányok, dér és parázs.
+- Új épületek a különleges pozíciókon és új szélmalom.
+
+</details>
+
 ## v0.7.0 (2026-12-16)
 
 - Armor and attack types: every unit and enemy has light, medium, heavy or fortified armor and a normal, piercing, magic or chaos attack. Chaos hits every armor the same. Tooltips show what each attack is strong and weak against.
