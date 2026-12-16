@@ -1,6 +1,32 @@
 # Changelog
 
 Wardens of the Six Realms, newest first. The same list is in the game under *What's new*.
+## v0.7.0 (2026-12-16)
+
+- Armor and attack types: every unit and enemy has light, medium, heavy or fortified armor and a normal, piercing, magic or chaos attack. Chaos hits every armor the same. Tooltips show what each attack is strong and weak against.
+- Some melee units (Orc Warrior, Bladedancer, Wolf Rider, Treant, Warchief) hit every enemy around their target.
+- The campaign is now 5 chapters of 6 stages. The first six stages are the tutorial chapter; each later chapter brings a new twist: blizzards, a firestorm of meteors, the rising dead and rift portals in the middle of the road.
+- 24 new enemies, many of them rare ones with abilities: regeneration, haste auras, ranged attacks, area blows, death explosions, ethereal and stealthy foes, necromancers, siege carts and four new bosses.
+- Every finished chapter gives each faction a new unit: Bladedancer, Starweaver, Treant and Stormcaller for the elves; Wolf Rider, Orc Shaman, Axe Thrower and Warchief for the orcs. Four new cross-faction synergies.
+- Every stage has a unique special position (watchtower, moonwell, rune circle, ballista...): one ranged unit can stand there and gets that spot's own bonus.
+- Before a stage the campaign map lists every enemy type you will meet, with its armor, attack and abilities, and the stage's special position.
+- Enemies always face the castle; your units always face what they attack, or the nearest enemy.
+- Units can now be upgraded to level 10.
+
+<details><summary>Magyarul</summary>
+
+- Páncél- és támadástípusok: minden egységnek és ellenfélnek könnyű, közepes, nehéz vagy megerősített páncélja, és normál, átütő, mágikus vagy káosz támadása van. A káosz minden páncélra ugyanannyit sebez. A leírások megmutatják, mi ellen erős és mi ellen gyenge egy támadás.
+- Néhány közelharcos (Ork harcos, Pengetáncos, Farkaslovas, Fapásztor, Hadvezér) a célpont körüli összes ellenfelet eltalálja.
+- A hadjárat most 5 fejezet, fejezetenként 6 pályával. Az első hat pálya a bevezető fejezet; minden további fejezet új nehézséget hoz: hóviharokat, meteoresőt, feltámadó holtakat és az út közepén nyíló hasadékokat.
+- 24 új ellenfél, sok közülük ritka, képességekkel: regenerálódás, gyorsító aura, távolsági támadás, területsebzés, halálkor robbanás, testetlen és lopakodó ellenfelek, halottidézők, ostromszekerek és négy új főellenség.
+- Minden teljesített fejezet után minden frakció új egységet kap: az elfek Pengetáncost, Csillagszövőt, Fapásztort és Viharidézőt, az orkok Farkaslovast, Ork sámánt, Baltavetőt és Hadvezért. Négy új frakcióközi szinergia.
+- Minden pályán van egy egyedi különleges pozíció (őrtorony, holdkút, rúnakör, ballista...): egy távolsági egység állhat rajta, és megkapja a hely saját bónuszát.
+- Pálya előtt a kampánytérkép felsorolja az összes ellenféltípust páncéllal, támadással és képességekkel, valamint a pálya különleges pozícióját.
+- Az ellenfelek mindig a vár felé néznek, az egységeid mindig arra, amit támadnak, vagy a legközelebbi ellenfélre.
+- Az egységek mostantól 10. szintig fejleszthetők.
+
+</details>
+
 ## v0.6.3 (2026-12-15)
 
 - Enemies no longer stop when they reach your units: they keep pushing forward at a slower pace while they fight.
