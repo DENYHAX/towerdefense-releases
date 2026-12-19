@@ -1,6 +1,30 @@
 # Changelog
 
 Wardens of the Six Realms, newest first. The same list is in the game under *What's new*.
+## v0.10.0 (2026-12-19)
+
+- Every stage now has an enemy profile (Armored column, Swarm, Air raid, Fast raiders, Dark arts or Siege train) shown on the campaign map: most of its waves follow that theme, so each stage asks for a different army.
+- Sharper attack and armor matchups. Chaos now deals 20% less to everything except fortified armor (+15%). Siege engines (Catapult, Hellcannon, Trebuchet, Rootflinger) can't hit flyers and can't hit enemies right next to them.
+- Levels give +20% per level instead of +25%, and each chapter has a level cap (3, 5, 7, 9, 10). Upgrades can be reset for free on the campaign map, so you can rebuild for every stage.
+- Stage twists and optional challenges: Iron Column, Forced March, Bloodthirst, Lean Times, Regrowth, Scorched Earth, No Retreat, Few Banners, Crumbling Walls and Veterans. Each chosen challenge gives +1 upgrade point, a flawless victory +1 more, and stops now earn up to 3 stars.
+- Hard difficulty, chosen by the host on the campaign map.
+- Terrain: high ground gives ranged units +20% range, heavy and fortified units sink in bogs, and some stages limit how many units each player may field.
+- Three new enemies that hunt your back line: the Goblin Bombard outranges your towers and targets your most valuable unit, the Hex Witch silences your deadliest unit, and the Night Stalker throws knives at your archers and mages first. Enemies also hit your units harder in later chapters.
+- Play solo now opens the war council first, so you can choose your faction before the campaign starts.
+
+<details><summary>Magyarul</summary>
+
+- Minden pályának van ellenfél-profilja (Páncélos oszlop, Raj, Légitámadás, Gyors portyázók, Sötét mágia vagy Ostromsereg), ami a hadjárat-térképen látszik: a hullámok nagy része ezt követi, így minden pálya más sereget kíván.
+- Élesebb támadás- és páncéltípus-viszonyok. A káosz mostantól 20%-kal kevesebbet sebez mindenre, kivéve a megerősített páncélt (+15%). Az ostromgépek (kőhajító, pokolágyú, trebuchet, gyökérhajító) nem találják el a repülőket és a közvetlenül mellettük lévő ellenfeleket.
+- Szintenként +20% jár +25% helyett, és minden fejezetnek van szintplafonja (3, 5, 7, 9, 10). A fejlesztések a hadjárat-térképen ingyen visszavehetők, így minden pályához újraépítheted a sereget.
+- Pálya-csavarok és választható kihívások: Vasoszlop, Erőltetett menet, Vérszomj, Szűk esztendő, Újranövés, Felperzselt föld, Nincs visszavonulás, Kevés zászló, Omladozó falak és Veteránok. Minden választott kihívás +1 fejlesztési pontot ad, a hibátlan győzelem további +1-et, a megállókért pedig legfeljebb 3 csillag jár.
+- Nehéz fokozat, amit a host a hadjárat-térképen választ.
+- Terep: a magaslaton álló távolsági egységek +20% hatótávot kapnak, a nehéz és megerősített egységek elsüllyednek a mocsárban, és egyes pályákon korlátozott, hány egységet állíthat ki egy játékos.
+- Három új ellenfél, amely a hátsó sort vadássza: a goblin bombázó túllő a tornyaidon és a legértékesebb egységedet célozza, az átokboszorka elnémítja a leghalálosabb egységedet, az éji orgyilkos pedig elsőként az íjászokra és mágusokra dobál. A későbbi fejezetekben az ellenfelek nagyobbat is ütnek az egységeidre.
+- Az egyjátékos mód most először a haditanácsot nyitja meg, így a hadjárat előtt kiválaszthatod a frakciódat.
+
+</details>
+
 ## v0.9.0 (2026-12-16)
 
 - Four new playable factions: Undead, Humans, Plants and Demons, each with 7 units (including a gold earner), their own specialisations and art.
