@@ -1,6 +1,16 @@
 # Changelog
 
 Wardens of the Six Realms, newest first. The same list is in the game under *What's new*.
+## v0.10.1 (2026-12-19)
+
+- Unit portraits no longer spill out of their frames on the unit cards, in the campaign map's upgrade list and in the new enemy pop-up: tall or wide characters (such as the Blossom Queen) are scaled down to fit.
+
+<details><summary>Magyarul</summary>
+
+- Az egységek képe már nem lóg ki a keretből az egységkártyákon, a hadjárat-térkép fejlesztési listájában és az új ellenség ablakában: a magas vagy széles karaktereket (például a Virágkirálynőt) a játék arányosan lekicsinyíti.
+
+</details>
+
 ## v0.10.0 (2026-12-19)
 
 - Every stage now has an enemy profile (Armored column, Swarm, Air raid, Fast raiders, Dark arts or Siege train) shown on the campaign map: most of its waves follow that theme, so each stage asks for a different army.
