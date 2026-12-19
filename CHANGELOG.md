@@ -1,6 +1,24 @@
 # Changelog
 
 Wardens of the Six Realms, newest first. The same list is in the game under *What's new*.
+## v0.11.0 (2026-12-19)
+
+- Bosses: every stage now ends with a boss that has to be slain to win. 30 new bosses with their own skills: charges, ground slams that stun your units, magic wards, meteor barrages, enrage, blinking forward, life drain and multi-phase fights with summons. A boss bar shows its health, and a boss that reaches the gate besieges the castle until you bring it down.
+- Hidden boss arenas: after the six stops of a chapter a 7th, hidden stop appears on the map. There you face the chapter's giant alone on a spiral road around your castle. If you lose, only the boss fight restarts, and the next chapter opens once the giant falls.
+- Save system: 5 solo and 5 co-op save slots, Continue and Load game in the main menu, automatic saving after every battle and upgrade. Co-op saves load when the same players are in the lobby. Older saves are upgraded automatically.
+- Achievements: 88 achievements for stages, chapters, bosses, factions, Hard mode, stars, challenges and co-op, with progress bars, unlock pop-ups and an Achievements page in the main menu. They belong to your profile, not to a save.
+- The game has its own icon and a pixel-art loading screen.
+
+<details><summary>Magyarul</summary>
+
+- Bossok: minden pálya végén jön egy boss, és csak akkor nyered meg a csatát, ha legyőzöd. 30 új boss saját képességekkel: roham, egységeket megbénító földrengető csapás, varázspajzs, meteorzápor, feldühödés, előreugrás, életszívás és többfázisú harc idézésekkel. Boss-életcsík mutatja az állapotát, és ha eléri a kaput, addig ostromolja a várat, amíg le nem győzöd.
+- Rejtett boss arénák: egy fejezet hat megállója után egy rejtett 7. megálló jelenik meg a térképen. Ott egyedül a fejezet óriása ellen harcolsz egy vár köré tekeredő spirális úton. Ha elbukod, csak a bossharc indul újra, és a következő fejezet az óriás legyőzése után nyílik meg.
+- Mentési rendszer: 5 egyjátékos és 5 co-op mentési hely, Folytatás és Játék betöltése a főmenüben, automatikus mentés minden csata és fejlesztés után. A co-op mentés akkor tölthető be, ha ugyanazok a játékosok vannak a lobbiban. A régi mentéseket a játék automatikusan frissíti.
+- Teljesítmények: 88 teljesítmény pályákért, fejezetekért, bossokért, népekért, nehéz módért, csillagokért, kihívásokért és co-opért, haladásjelzővel, felugró értesítéssel és külön Teljesítmények oldallal a főmenüben. A profilodhoz tartoznak, nem egy mentéshez.
+- A játéknak saját ikonja és pixel-art töltőképernyője lett.
+
+</details>
+
 ## v0.10.1 (2026-12-19)
 
 - Unit portraits no longer spill out of their frames on the unit cards, in the campaign map's upgrade list and in the new enemy pop-up: tall or wide characters (such as the Blossom Queen) are scaled down to fit.
