@@ -1,6 +1,16 @@
 # Changelog
 
 Wardens of the Six Realms, newest first. The same list is in the game under *What's new*.
+## v0.11.1 (2026-12-19)
+
+- Anonymous statistics (only if you allowed them) now also cover boss fights, the hidden arenas, games continued from a save and achievement unlocks, so bosses and arenas can be balanced from real games.
+
+<details><summary>Magyarul</summary>
+
+- A névtelen statisztika (csak ha engedélyezted) mostantól a bossharcokat, a rejtett arénákat, a mentésből folytatott játékokat és a teljesítmények feloldását is lefedi, így a bossokat és arénákat valódi játékok alapján tudjuk kiegyensúlyozni.
+
+</details>
+
 ## v0.11.0 (2026-12-19)
 
 - Bosses: every stage now ends with a boss that has to be slain to win. 30 new bosses with their own skills: charges, ground slams that stun your units, magic wards, meteor barrages, enrage, blinking forward, life drain and multi-phase fights with summons. A boss bar shows its health, and a boss that reaches the gate besieges the castle until you bring it down.
