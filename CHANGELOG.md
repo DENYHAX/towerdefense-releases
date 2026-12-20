@@ -1,6 +1,30 @@
 # Changelog
 
 Wardens of the Six Realms, newest first. The same list is in the game under *What's new*.
+## v0.12.0 (2026-12-20)
+
+- All new hand-pixelled art for the whole game: every unit, enemy and boss of the six factions redrawn with animations, plus new ground, roads, trees, props and weather for all five lands.
+- Bigger battlefields with a camera: pan with WASD, the arrow keys, the screen edges or the middle mouse button, and zoom with the mouse wheel.
+- Crisp shadows, soft banded lighting and a new look for high ground: a grassy plateau with a rocky bank.
+- New interface: pixel-art panels and buttons, an animated main menu, a loading screen, hand-drawn chapter maps, faction shields and special buildings.
+- Campaign: a new army window. Every unit as a card with its level, stats now and after the next level, both specialisations side by side with their numbers, and synergies. A glowing button shows when you have points to spend.
+- Settings now have tabs (General, Graphics, Sound). Graphics: windowed, fullscreen or exclusive fullscreen, window size, monitor, pixel scaling (automatic, pixel-perfect or fill), vsync, frame rate limit, FPS counter, screen shake and particles. F11 or Alt+Enter switches fullscreen.
+- 4K and other resolutions and aspect ratios: 4K is a crisp 4x, 1440p fills the screen, ultrawide and 16:10 screens keep the picture whole.
+- The Saves entry is always in the main menu.
+
+<details><summary>Magyarul</summary>
+
+- Teljesen új, kézzel pixelezett grafika az egész játékban: a hat nép minden egysége, ellenfele és bossa újrarajzolva, animációkkal, és új talaj, utak, fák, tereptárgyak és időjárás mind az öt vidéken.
+- Nagyobb csatamezők kamerával: mozgatás WASD-vel, nyilakkal, a képernyő szélével vagy a középső egérgombbal, nagyítás az egérgörgővel.
+- Éles árnyékok, lágy sávos fények, és új magaslat: füves fennsík köves partfallal.
+- Új felület: pixel art panelek és gombok, animált főmenü, töltőképernyő, kézzel rajzolt fejezettérképek, népcímerek és különleges épületek.
+- Hadjárat: új Sereg ablak. Minden egység egy kártya a szintjével, a mostani és a következő szint utáni értékeivel, a két specializáció egymás mellett, számokkal, és a szinergiák. Egy villogó gomb jelzi, ha van elkölthető pontod.
+- A Beállítások fülekre oszlanak (Általános, Grafika, Hang). Grafika: ablakos, teljes vagy kizárólagos teljes képernyő, ablakméret, monitor, pixelméretezés (automatikus, pixelpontos vagy kitöltés), VSync, FPS-korlát, FPS kijelzése, képernyőrázkódás és részecskék. Az F11 vagy Alt+Enter vált teljes képernyőre.
+- 4K és más felbontások, képarányok: 4K-n éles 4x nagyítás, 1440p-n kitölti a képernyőt, ultraszéles és 16:10-es kijelzőn is egészben látszik a kép.
+- A Mentések menüpont mindig látszik a főmenüben.
+
+</details>
+
 ## v0.11.1 (2026-12-19)
 
 - Anonymous statistics (only if you allowed them) now also cover boss fights, the hidden arenas, games continued from a save and achievement unlocks, so bosses and arenas can be balanced from real games.
