@@ -1,6 +1,16 @@
 # Changelog
 
 Wardens of the Six Realms, newest first. The same list is in the game under *What's new*.
+## v0.13.3 (2026-12-21)
+
+- Army window: the wide Reset skills button is now a compact reset icon; hover it to see what it does.
+
+<details><summary>Magyarul</summary>
+
+- Sereg ablak: a széles Képességek visszavétele gomb helyett egy kis reset ikon van; ha fölé viszed az egeret, kiírja, mit csinál.
+
+</details>
+
 ## v0.13.2 (2026-12-21)
 
 - Co-op Ready check on the campaign map too: after upgrading, guests press Ready for battle (press again to keep upgrading), the player list shows who is ready, and the host can start the next battle only once everyone is ready. Everyone is set back to not ready when a battle starts.
