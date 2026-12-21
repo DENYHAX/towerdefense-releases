@@ -1,6 +1,18 @@
 # Changelog
 
 Wardens of the Six Realms, newest first. The same list is in the game under *What's new*.
+## v0.13.2 (2026-12-21)
+
+- Co-op Ready check on the campaign map too: after upgrading, guests press Ready for battle (press again to keep upgrading), the player list shows who is ready, and the host can start the next battle only once everyone is ready. Everyone is set back to not ready when a battle starts.
+- The XP bar moved from under every placed unit to the unit picker cards: one bar per unit type, gold when the chapter's level cap is reached.
+
+<details><summary>Magyarul</summary>
+
+- Co-op Kész jelzés a hadjárat térképén is: fejlesztés után a vendégek megnyomják a Kész a csatára gombot (újabb kattintással tovább fejleszthetnek), a játékoslistában látszik, ki kész, és a host csak akkor indíthatja a következő csatát, ha mindenki kész. Csata kezdetekor mindenki visszakerül nincs kész állapotba.
+- Az XP-sáv a lerakott egységek alól átkerült az egységválasztó kártyákra: egységtípusonként egy sáv, amely aranyszínű lesz, ha elérte a fejezet szintkorlátját.
+
+</details>
+
 ## v0.13.1 (2026-12-21)
 
 - Co-op lobby Ready check: guests press Ready (this locks their banner, press again to change it), every player row shows Ready or Not ready, and the host can start the campaign or load a co-op save only once everyone is ready.
