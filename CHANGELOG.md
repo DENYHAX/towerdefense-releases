@@ -1,6 +1,34 @@
 # Changelog
 
 Wardens of the Six Realms, newest first. The same list is in the game under *What's new*.
+## v0.13.0 (2026-12-21)
+
+- New guided tutorial on the Training Grounds: it shows the road and castle, the camera, gold, where melee and ranged units should stand, card limits, gold earners, combat types, calling waves, selling, special positions and terrain. The main menu points new players to it.
+- While you hold a unit, every cell where it may stand is tinted green.
+- Progression rework: units earn XP in battle and level up during the fight (full heal on level up), with a thin XP bar under each unit. Levels carry over between battles, even after a defeat.
+- Gold purse instead of upgrade points: leftover battle gold and a victory bonus go into your purse. Spend it on unit skills (might, vigor, haste, drill) and specialisations in the Army window.
+- New shared Castle on the campaign map: players pay gold into the treasury and build walls, forge, barracks, market, watchtower, training ground and chapel for lasting bonuses.
+- Battle scoreboard at the end of every fight: kills, damage, level ups, best unit and gold.
+- Older saves are converted: upgrade points become purse gold, levels and specialisations stay.
+- New music: every chapter has its own battle theme that grows into a fuller action layer while enemies are on the field, plus boss, campaign map and main menu music.
+- Ambient sounds for every land, softer and more varied sound effects, and a new Ambience volume slider.
+- On stages with an army limit the battle bar shows Army x/y, so you always see how many units you can still place, and the limit messages now explain which limit you hit.
+
+<details><summary>Magyarul</summary>
+
+- Új, vezetett oktatás a Gyakorlótéren: bemutatja az utat és a várat, a kamerát, az aranyat, hova álljanak a közelharcos és a távolsági egységek, a kártyalimiteket, az aranytermelőket, a harci típusokat, a hullámok hívását, az eladást, a különleges pozíciókat és a terepet. A főmenü az új játékosokat ide irányítja.
+- Amíg egységet tartasz a kézben, zöld színnel látszik minden mező, ahová állhat.
+- Átdolgozott fejlődés: az egységek csatában tapasztalatot (XP) gyűjtenek és harc közben szintet lépnek (szintlépéskor teljesen meggyógyulnak), mindegyik alatt vékony XP-csíkkal. A szintek megmaradnak a csaták között, vereség után is.
+- Erszény a fejlesztési pontok helyett: a csatában megmaradt arany és a győzelmi bónusz az erszényedbe kerül. A Sereg ablakban képességekre (erő, szívósság, gyorsaság, kiképzés) és specializációkra költheted.
+- Új közös Vár a hadjárat-térképen: a játékosok aranyat fizetnek a kincstárba, és falat, kovácsműhelyt, barakkot, piacot, őrtornyot, kiképzőteret és kápolnát építenek tartós bónuszokért.
+- Eredménytábla minden csata végén: ölések, sebzés, szintlépések, legjobb egység és arany.
+- A régi mentések átalakulnak: a fejlesztési pontokból erszényarany lesz, a szintek és specializációk megmaradnak.
+- Új zene: minden fejezetnek saját csatazenéje van, ami teltebb akció-rétegre vált, amíg ellenség van a pályán, plusz boss-, térkép- és főmenüzene.
+- Környezeti hangok minden vidéken, lágyabb és változatosabb hangeffektek, és új Környezet hangerő-csúszka.
+- Sereglimites pályákon a csatasávon látszik a Sereg x/y, így mindig tudod, hány egységet rakhatsz még le, és a limit-üzenetek most megmondják, melyik limitbe ütköztél.
+
+</details>
+
 ## v0.12.0 (2026-12-20)
 
 - All new hand-pixelled art for the whole game: every unit, enemy and boss of the six factions redrawn with animations, plus new ground, roads, trees, props and weather for all five lands.
