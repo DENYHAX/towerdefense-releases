@@ -1,6 +1,16 @@
 # Changelog
 
 Wardens of the Six Realms, newest first. The same list is in the game under *What's new*.
+## v0.13.1 (2026-12-21)
+
+- Co-op lobby Ready check: guests press Ready (this locks their banner, press again to change it), every player row shows Ready or Not ready, and the host can start the campaign or load a co-op save only once everyone is ready.
+
+<details><summary>Magyarul</summary>
+
+- Co-op lobbi Kész jelzés: a vendégek megnyomják a Kész gombot (ez rögzíti a zászlójukat, újabb kattintással változtathatnak), minden játékos sorában látszik, hogy kész-e, és a host csak akkor indíthatja a hadjáratot vagy tölthet be co-op mentést, ha mindenki kész.
+
+</details>
+
 ## v0.13.0 (2026-12-21)
 
 - New guided tutorial on the Training Grounds: it shows the road and castle, the camera, gold, where melee and ranged units should stand, card limits, gold earners, combat types, calling waves, selling, special positions and terrain. The main menu points new players to it.
